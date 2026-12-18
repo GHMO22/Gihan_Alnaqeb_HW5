@@ -1,4 +1,4 @@
--- استورد هذا الملف من phpMyAdmin (تبويب Import) أو انسخه في تبويب SQL
+
 CREATE DATABASE IF NOT EXISTS shop_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE shop_db;
 
